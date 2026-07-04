@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#eef3f8;
+}
+
+header{
+    background:linear-gradient(135deg,#2c3e50,#3498db);
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+header p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+#searchInput{
+    width:400px;
+    max-width:90%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    outline:none;
+}
+
+#searchBtn{
+    padding:14px 25px;
+    border:none;
+    border-radius:30px;
+    background:#27ae60;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+#searchBtn:hover{
+    background:#219150;
+}
+
+.books-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:35px;
+}
+
+.book-card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    padding:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+    text-align:center;
+}
+
+.book-card:hover{
+    transform:translateY(-8px);
+}
+
+.book-card img{
+    width:150px;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.book-card h3{
+    color:#2c3e50;
+    margin-bottom:10px;
+}
+
+.book-card p{
+    text-align:left;
+    color:#555;
+    margin:6px 0;
+    font-size:14px;
+}
+
+.desc{
+    height:90px;
+    overflow:hidden;
+}
+
+.book-card button{
+    margin-top:15px;
+    width:100%;
+    background:#3498db;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.book-card button:hover{
+    background:#2980b9;
+}
+
+.welcome{
+    text-align:center;
+    color:#2c3e50;
+    margin-top:50px;
+}
+
+@media(max-width:600px){
+
+    #searchInput{
+        width:90%;
+    }
+
+    .book-card{
+        width:90%;
+    }
+
+}
